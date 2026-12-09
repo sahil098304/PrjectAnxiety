@@ -1,0 +1,6 @@
+{
+  "name": "CampusVoice — University Complaint Management",
+  "description": "Real-time university student complaint submission and live administrator resolution console powered by Flask, Flask-SocketIO, and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
